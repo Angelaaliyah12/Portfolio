@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
- "scripts": {
-  "dev": "eleventy --serve",
-  "build": "eleventy"
-},
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Angelaaliyah12/Portfolio.git"
