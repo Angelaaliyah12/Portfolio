@@ -1,0 +1,68 @@
+#projects {
+    padding: 60px 5%;
+    margin-top: 50px;
+
+    & > p {
+        color: white;
+        font-size: 1.3rem;
+        max-width: 450px;
+        margin: 20px 0 70px;
+    }
+
+    & article {
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        gap: 30px;
+        margin-bottom: 100px;
+
+        & section {
+            background: rgb(255 255 255 / 80%);
+            padding: 30px;
+            border-radius: 30px;
+            color: #0751D8;
+        }
+
+        & h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        & p {
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+
+        & img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+    }
+
+    & .funda-section {
+        grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 769px) {
+        & article {
+            grid-template-columns: 1fr 1.5fr;
+        }
+
+        & .funda-section {
+            grid-template-columns: 1.5fr 1fr;
+        }
+    }
+}
+
+.project-img {
+    width: 450px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.hvana-display {
+    height: 200px;
+    width: auto;
+}
