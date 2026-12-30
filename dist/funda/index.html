@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About</title>
+  <title>Funda</title>
   <link rel="stylesheet" href="/styles/style.css">
   <link rel="stylesheet" href="/styles/header.css">
   <link rel="stylesheet" href="/styles/projects.css">
-  <link rel="stylesheet" href="/styles/hvana.css">
+  <link rel="stylesheet" href="/styles/detailpage.css">
   <link rel="preload" as="image" href="/images/cloud.gif">
+  <meta name="view-transition" content="same-origin">
 </head>
 <body>
 
@@ -22,7 +23,7 @@
             fetchpriority="high">
     </a>
     <nav>
-        <a href="#projects" class="projects-text">Projects</a>
+        <a href="/#projects" class="projects-text">Projects</a>
         <a href="/about" class="about-text"> About</a>
     </nav>
 
@@ -32,9 +33,94 @@
 
   <main>
       
-<h1>Funda</h1>
-<img src="/images/funda-desk.png">
-<p>Dit is de detailpagina van <a href="funda.nl">funda.nl</a> wij moesten deze pagina opnieuw zelf schrijven </p>
+<section class="project">
+
+    <h1>Funda</h1>
+
+    <article>
+            <div class="detail-images">
+        <img class="funda-web" src="/images/funda-web.png">
+            </div>
+        <section>
+            <h2>Funda website</h2>
+            <p>
+                Hiernaast zie je de detail- en favorietenpagina van
+                <a href="https://www.funda.nl/" target="_blank">Funda</a>,
+                die we voor dit project opnieuw hebben opgebouwd.
+                Daarnaast heb ik een likefunctie ontwikkeld waarmee gebruikers
+                woningen als favoriet kunnen markeren. Deze woningen worden
+                opgeslagen en weergegeven op een aparte favorietenpagina.
+            </p>
+        </section>
+    </article>
+
+    <article>
+
+        <section>
+            <h2> Gemaakte Homepagina</h2>
+            <p>
+                Voor dit project heb ik ook een homepage ontworpen en ontwikkeld
+                waarop verschillende woningen worden weergegeven. Gebruikers
+                kunnen de woningen filteren en sorteren op prijs, van laag naar hoog.
+                De woninggegevens heb ik opgehaald uit Directus.
+                Daarnaast heeft iedere woning een eigen detailpagina met bijbehorende
+                informatie en afbeeldingen.
+                Om de website interactiever te maken, heb ik scroll- en
+                hoveranimaties toegevoegd.
+            </p>
+
+            <a href="https://proof-of-concept-ehpo.onrender.com/" target="_blank">
+                Bekijk de live website
+            </a>
+        </section>
+                <img src="/images/home-funda.png" alt="Homepage van het Funda-project">
+
+    </article>
+
+    <article>
+        <img src="/images/teller-funda.png" alt="Favorietenteller in de header">
+
+        <section>
+            <h2>Teller</h2>
+            <p>
+                Als extra toevoeging heb ik een teller aan de header toegevoegd.
+                Hiermee kan de gebruiker vanaf iedere pagina zien hoeveel woningen
+                er aan de favorieten zijn toegevoegd. Dit leek me een handige
+                functie om de gebruikservaring te verbeteren.
+            </p>
+        </section>
+    </article>
+
+    <article>
+
+        <section>
+            <h2>Gemaakte Favorietenpagina</h2>
+            <p>
+                Dit is de favorietenpagina die ik heb gemaakt. Hier worden alle woningen weergegeven
+                die de gebruiker als favoriet heeft gemarkeerd. Zo kunnen gebruikers
+                hun favoriete woningen gemakkelijk terugvinden.
+            </p>
+        </section>
+                <img src="/images/funda-fav.png" alt="Favorietenpagina van Funda">
+
+    </article>
+
+    <article>
+        <img src="/images/notitie-funda.png" alt="Notitiefunctie bij een favoriete woning">
+
+        <section>
+            <h2>Notitiefunctie</h2>
+            <p>
+                Daarnaast heb ik een notitiefunctie toegevoegd. Hiermee kunnen
+                gebruikers bij iedere favoriete woning een persoonlijke notitie
+                plaatsen, zodat ze belangrijke opmerkingen of aandachtspunten
+                gemakkelijk kunnen bewaren.
+            </p>
+        </section>
+    </article>
+
+</section>
+
 
   </main>
 
