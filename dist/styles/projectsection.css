@@ -1,0 +1,125 @@
+#projects {
+    padding: 60px 5%;
+    margin-top: 50px;
+
+    & > p {
+        color: white;
+        font-size: 1.3rem;
+        max-width: 450px;
+        margin: 20px 0 70px;
+    }
+
+    & article {
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        gap: 30px;
+        margin-bottom: 100px;
+
+        & section {
+            background: rgb(255 255 255 / 80%);
+            padding: 30px;
+            border-radius: 30px;
+        }
+
+        & h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        & p {
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+
+        & img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+    }
+
+    & .funda-section {
+        grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 769px) {
+        & article {
+            grid-template-columns: 1fr 1.5fr;
+        }
+
+        & .funda-section {
+            grid-template-columns: 1.5fr 1fr;
+        }
+    }
+}
+
+.project-img {
+    width: 450px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.hvana-display {
+    height: 200px;
+    width: auto;
+}
+
+.project-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0;
+    margin: 20px 0;
+    list-style: none;
+    li {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 16px;
+        background-color: white;
+        border-radius: 10px;
+                box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+
+
+        &::before {
+            content: "";
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+
+        &:nth-child(1)::before {
+            background-color: red;
+        }
+
+        &:nth-child(2)::before {
+            background-color: blue;
+        }
+
+        &:nth-child(3)::before {
+            background-color: yellow;
+        }
+
+        &:nth-child(4)::before {
+            background-color: purple;
+        }
+    }
+}
+.project-button {
+    display: flex;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    width: fit-content;
+    transition: transform 0.3s ease;
+
+    &:hover {
+        transform: scale(1.2);
+        text-decoration: underline wavy;
+        text-decoration-color: #2DC4E0;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 4px;
+    }
+}
