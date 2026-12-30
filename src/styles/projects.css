@@ -73,7 +73,6 @@
     padding: 0;
     margin: 20px 0;
     list-style: none;
-
     li {
         display: flex;
         align-items: center;
@@ -81,6 +80,8 @@
         padding: 8px 16px;
         background-color: white;
         border-radius: 10px;
+                box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+
 
         &::before {
             content: "";
