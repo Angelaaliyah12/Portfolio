@@ -1,0 +1,75 @@
+.hvana-project {
+    padding: 20px 5%;
+
+    & > h1 {
+        display:flex;
+        font-size: 5rem;
+        color: white;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 70px;
+        padding:0;
+    }
+
+    & article {
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        gap: 30px;
+        margin-bottom: 100px;
+
+        & section {
+            background: rgb(255 255 255 / 80%);
+            padding: 30px;
+            border-radius: 30px;
+        }
+
+        & h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        & p {
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+
+        & img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+    }
+
+     & .hvana-images {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+
+& .form{
+    width: 70%;
+    height: auto;
+}
+& .h-img{
+    width: 200%;
+    height: auto;
+}
+}
+    @media (min-width: 769px) {
+        & article {
+            grid-template-columns: 1fr 1.5fr;
+        }
+
+        & article.reverse {
+            grid-template-columns: 1.5fr 1fr;
+
+            & section {
+                order: 2;
+            }
+        }
+
+        & .hvana-images {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+}

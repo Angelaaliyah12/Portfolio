@@ -4,6 +4,12 @@ html{
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;    
+    background-color: #2BC3E0;
+    min-height: 100%;
+}
+body{
+    min-height: 100vh;
+    background: transparent;
 }
 *{
     margin:0;
@@ -35,5 +41,51 @@ html{
 
     100% {
         transform: translateY(0);
+    }
+}
+@view-transition {
+    navigation: auto;
+}
+::view-transition-old(root) {
+    animation: none;
+}
+
+::view-transition-new(root) {
+    animation: cloud-transition 1.2s linear both;
+    background: transparent;
+}
+
+
+
+@keyframes cloud-transition {
+    from {
+        clip-path: shape(
+            from 0% 0%,
+            line to 12% 0%,
+            curve to 12% 33.33% with 25% 0% / 25% 33.33%,
+            curve to 12% 66.66% with 25% 33.33% / 25% 66.66%,
+            curve to 12% 100% with 25% 66.66% / 25% 100%,
+            line to 0% 100%,
+            close
+        );
+    }
+
+    to {
+        clip-path: shape(
+            from 0% 0%,
+            line to 100% 0%,
+            curve to 100% 33.33% with 130% 0% / 130% 33.33%,
+            curve to 100% 66.66% with 130% 33.33% / 130% 66.66%,
+            curve to 100% 100% with 130% 66.66% / 130% 100%,
+            line to 0% 100%,
+            close
+        );
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    ::view-transition-old(root),
+    ::view-transition-new(root) {
+        animation: none;
     }
 }
