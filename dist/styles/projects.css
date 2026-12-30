@@ -65,9 +65,51 @@
     height: 200px;
     width: auto;
 }
+
+.project-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0;
+    margin: 20px 0;
+    list-style: none;
+
+    li {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 16px;
+        background-color: white;
+        border-radius: 10px;
+
+        &::before {
+            content: "";
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+
+        &:nth-child(1)::before {
+            background-color: red;
+        }
+
+        &:nth-child(2)::before {
+            background-color: blue;
+        }
+
+        &:nth-child(3)::before {
+            background-color: yellow;
+        }
+
+        &:nth-child(4)::before {
+            background-color: purple;
+        }
+    }
+}
 .project-button {
     display: flex;
     color: black;
+    font-weight: bold;
     text-decoration: none;
     width: fit-content;
     transition: transform 0.3s ease;
