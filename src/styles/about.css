@@ -1,0 +1,85 @@
+.about {
+    padding: 60px 5%;
+
+    & h1 {
+        text-align: center;
+        font-size: clamp(3rem, 8vw, 6rem);
+    }
+
+    & > h1,
+    & > h2 {
+        color: white;
+        margin-bottom: 40px;
+    }
+
+    & > h2 {
+        margin-top: 80px;
+        font-size: 60px;
+    }
+
+    & article {
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        gap: 30px;
+        margin-bottom: 80px;
+    }
+
+    & article img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        border-radius: 20px;
+    }
+
+    & .about-intro img {
+        max-width: 350px;
+        aspect-ratio: 1;
+    }
+
+    & .about-text,
+    & .fdnd-text,
+    & .software-text,
+    & .amfi-text,
+    & .havo-text {
+        background: rgba(255, 255, 255, 0.85);
+        padding: 30px;
+        border-radius: 20px;
+    }
+
+    & article h3,
+    & article h2 {
+        margin-bottom: 15px;
+    }
+
+    & article p,
+    & article li {
+        line-height: 1.7;
+    }
+    & .photo-angel{
+                margin-left: clamp(0rem, -3.125rem + 15.625vw, 9.375rem);
+
+    }
+    & .fdnd-display{
+        width: 350px;
+        height: auto;
+    }
+    & .amfi-display{
+        width: 300px;
+        height: auto;
+        margin-left: clamp(0rem, -3.125rem + 15.625vw, 9.375rem);
+    }
+}
+
+@media (min-width: 769px) {
+    .about {
+        & article {
+            grid-template-columns: 1fr 1.5fr;
+        }
+
+        & .software-section,
+        & .havo-section {
+            grid-template-columns: 1.5fr 1fr;
+        }
+    }
+}
